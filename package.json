@@ -1,0 +1,9 @@
+{
+  "dependencies": {
+    "better-sqlite3": "^11.10.0",
+    "crypto": "^1.0.1",
+    "express": "^5.1.0",
+    "get-port": "^7.1.0",
+    "path": "^0.12.7"
+  }
+}
